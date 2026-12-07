@@ -47,13 +47,23 @@ Hasil pengujian menunjukkan bahwa produk P01 dan P05 berhasil diproses, sedangka
 
 ## Penjelasan Konsep Dart
 
-Dalam program ini, `var` digunakan ketika tipe data dapat disimpulkan secara otomatis oleh Dart. `final` digunakan untuk variabel yang nilainya hanya ditetapkan satu kali, seperti katalog dan daftar pesanan. Sementara itu, `const` digunakan untuk nilai konstan yang sudah diketahui sebelum program dijalankan. Ketiga konsep tersebut membantu mengatur penggunaan variabel agar lebih terstruktur.
+Dalam program ini, `var` digunakan ketika tipe data dapat disimpulkan secara otomatis oleh Dart. `final` digunakan untuk variabel yang nilainya hanya ditetapkan satu kali, seperti katalog dan daftar pesanan. Sementara itu, `const` digunakan untuk nilai konstan yang sudah diketahui sebelum program dijalankan.
 
 Null safety digunakan untuk mencegah kesalahan akibat nilai null. Contohnya, `stdin.readLineSync() ?? ''` memastikan input tetap memiliki nilai berupa string kosong jika tidak ada masukan. Selain itu, `int.tryParse()` digunakan untuk mengubah jumlah pesanan menjadi bilangan bulat tanpa menyebabkan program berhenti ketika pengguna memasukkan karakter yang tidak sesuai. Pemeriksaan kode produk dan jumlah juga dilakukan sebelum data diproses.
 
 ## Analisis Program
 
 Program diperiksa menggunakan perintah `dart analyze` untuk memastikan tidak terdapat masalah pada kode. Pengujian dilakukan menggunakan dua skenario, yaitu pesanan valid dan pesanan yang mengandung kode produk tidak valid. Kedua pengujian digunakan untuk memastikan program dapat menghitung pembayaran dan menangani kesalahan input dengan baik.
+
+## Struktur Folder
+
+- `bin/kasir.dart`: Program utama aplikasi kasir.
+- `bin/kalkulator.dart`: Program latihan kalkulator.
+- `bin/analisis_teks.dart`: Program latihan analisis teks.
+- `bin/data_nilai.dart`: Program latihan pengolahan data nilai.
+- `screenshots/`: Folder bukti hasil pengujian program.
+- `README.md`: Dokumentasi proyek.
+- `pubspec.yaml`: Konfigurasi proyek Dart.
 
 ## Penggunaan AI
 
