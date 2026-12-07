@@ -10,27 +10,40 @@
 
 ## Deskripsi Program
 
-Program Kasir Console dibuat menggunakan bahasa pemrograman Dart. Program ini menyediakan katalog produk, menerima pesanan pelanggan, menghitung total belanja, memberikan diskon, dan menampilkan struk pembayaran.
+Program Kasir Console dibuat menggunakan bahasa pemrograman Dart. Program ini digunakan untuk menampilkan katalog produk, menerima pesanan pelanggan, menghitung total belanja, memberikan diskon, dan menampilkan struk pembayaran.
 
 ## Fitur Program
 
 1. Menampilkan katalog minimal lima produk.
 2. Menerima input pesanan dalam satu baris.
 3. Memvalidasi kode produk dan jumlah pembelian.
-4. Menghitung subtotal dan total pembayaran.
+4. Menghitung subtotal setiap produk dan total pembayaran.
 5. Memberikan diskon 10% untuk pembelian minimal Rp100.000.
-6. Menampilkan kategori produk yang dibeli.
-7. Mencatat pesanan yang ditolak.
+6. Menampilkan kategori produk yang dibeli menggunakan Set.
+7. Mencatat pesanan yang ditolak karena kode atau jumlah tidak valid.
+8. Menampilkan struk pembayaran.
 
 ## Screenshot Pengujian
 
-### 1. Pesanan Valid
+### 1. Pengujian Pesanan Valid
 
-![Pesanan Valid](screenshots/pesanan-valid.png)
+Pesanan yang dimasukkan:
 
-### 2. Pesanan dengan Kode Tidak Valid
+`P01x2, P05x1`
 
-![Pesanan Tidak Valid](screenshots/pesanan-tidak-valid.png)
+Hasil pengujian menunjukkan bahwa kedua produk berhasil diproses dan diskon diberikan karena total belanja mencapai Rp100.000.
+
+![Screenshot Pesanan Valid](screenshots/Screenshot%202026-12-07%20173544.png)
+
+### 2. Pengujian Pesanan Tidak Valid
+
+Pesanan yang dimasukkan:
+
+`P01x2, P05x1, P09x3`
+
+Hasil pengujian menunjukkan bahwa produk P01 dan P05 berhasil diproses, sedangkan P09 ditolak karena kode produk tidak tersedia dalam katalog.
+
+![Screenshot Pesanan Tidak Valid](screenshots/Screenshot%202026-12-07%20173603.png)
 
 ## Penjelasan Konsep Dart
 
@@ -40,8 +53,8 @@ Null safety digunakan untuk mencegah kesalahan akibat nilai null. Contohnya, `st
 
 ## Analisis Program
 
-Program diperiksa menggunakan perintah `dart analyze` dan diuji dengan pesanan valid serta pesanan yang mengandung kode produk tidak valid.
+Program diperiksa menggunakan perintah `dart analyze` untuk memastikan tidak terdapat masalah pada kode. Pengujian dilakukan menggunakan dua skenario, yaitu pesanan valid dan pesanan yang mengandung kode produk tidak valid. Kedua pengujian digunakan untuk memastikan program dapat menghitung pembayaran dan menangani kesalahan input dengan baik.
 
 ## Penggunaan AI
 
-ChatGPT digunakan sebagai alat bantu dalam memahami materi Dart, menyusun kode program, dan melakukan pengujian. Kode dipelajari dan dijalankan kembali secara mandiri.
+ChatGPT digunakan sebagai alat bantu dalam memahami materi Dart, menyusun kode program, memperbaiki kesalahan, dan melakukan pengujian. Kode program dipelajari dan dijalankan kembali secara mandiri.
